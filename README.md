@@ -7,8 +7,6 @@
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=YoussefMohamedElAnsary&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
-
 </div>
 
 ---
