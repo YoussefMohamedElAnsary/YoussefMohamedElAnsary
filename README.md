@@ -47,14 +47,14 @@ const youssef = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefMohamedElAnsary/cloudinary-saas">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=cloudinary-saas&theme=tokyonight&hide_border=true" width="100%" alt="Cloudinary SaaS repository card" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=cloudinary-saas&theme=tokyonight&hide_border=true" width="100%" alt="Cloudinary SaaS repository" />
       </a>
       <h3>Cloudinary SaaS</h3>
       <p>An image formatting and video compression tool that simplifies media optimization.</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefMohamedElAnsary/Booksore-website">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=Booksore-website&theme=tokyonight&hide_border=true" width="100%" alt="Bookstore Website repository card" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=Booksore-website&theme=tokyonight&hide_border=true" width="100%" alt="Bookstore Website repository" />
       </a>
       <h3>Bookstore Website</h3>
       <p>A bookstore web application built with React and Spring Boot.</p>
@@ -63,7 +63,7 @@ const youssef = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefMohamedElAnsary/mini-instapay">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=mini-instapay&theme=tokyonight&hide_border=true" width="100%" alt="Mini InstaPay repository card" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=mini-instapay&theme=tokyonight&hide_border=true" width="100%" alt="Mini InstaPay repository" />
       </a>
       <h3>Mini InstaPay</h3>
       <p>A payment simulation project inspired by digital payment applications.</p>
