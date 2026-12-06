@@ -1,14 +1,13 @@
- <!-- HEADER -->
-
+<!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:0891b2&height=210&section=header&text=Youssef%20Mohamed%20El%20Ansary&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20in%20Progress&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:0891b2&height=210&section=header&text=Youssef%20Mohamed%20El%20Ansary&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20in%20Progress&descAlignY=58&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;JavaScript+%7C+Node.js+Developer;Building+%7C+Learning+%7C+Improving;Turning+ideas+into+code." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;JavaScript+%7C+Node.js+Developer;Building+%7C+Learning+%7C+Improving;Turning+ideas+into+code" />
 
-<br/>
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=YoussefMohamedElAnsary&style=flat-square&color=0891b2&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=YoussefMohamedElAnsary&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -39,29 +38,60 @@ const youssef = {
 ## ⚡ Tech Stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,postgres,mongodb,prisma,git,github,vscode,docker,postman&theme=dark"/>
-
+  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,git,github,vscode&theme=dark" />
 </div>
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YoussefMohamedElAnsary/cloudinary-saas">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=cloudinary-saas&theme=tokyonight&hide_border=true" width="100%" alt="Cloudinary SaaS repository card" />
+      </a>
+      <h3>Cloudinary SaaS</h3>
+      <p>An image formatting and video compression tool that simplifies media optimization.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YoussefMohamedElAnsary/Booksore-website">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=Booksore-website&theme=tokyonight&hide_border=true" width="100%" alt="Bookstore Website repository card" />
+      </a>
+      <h3>Bookstore Website</h3>
+      <p>A bookstore web application built with React and Spring Boot.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YoussefMohamedElAnsary/mini-instapay">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=mini-instapay&theme=tokyonight&hide_border=true" width="100%" alt="Mini InstaPay repository card" />
+      </a>
+      <h3>Mini InstaPay</h3>
+      <p>A payment simulation project inspired by digital payment applications.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>GenHome</h3>
+      <p>A 3D home design website that lets users explore and design home spaces.</p>
+      <p>
+        <a href="https://github.com/GenHome/genhome-frontend">Frontend Repository</a>
+        ·
+        <a href="https://github.com/GenHome/genhome-backend">Backend Repository</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/YoussefMohamedElAnsary?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/YoussefMohamedElAnsary?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+  </a>
+</p>
 
 ## 🤝 Connect With Me
 
 <div align="center">
-
-<a href="https://github.com/YoussefMohamedElAnsary">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/YoussefMohamedElAnsary">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </div>
 
 ---
@@ -70,6 +100,6 @@ const youssef = {
 
 ### 💻 Building something better, one commit at a time.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:0f172a&height=110&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:0f172a&height=110&section=footer" />
 
 </div>
