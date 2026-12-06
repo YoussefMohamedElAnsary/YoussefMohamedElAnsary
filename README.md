@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:0891b2&height=210&section=header&text=Youssef%20Mohamed%20El%20Ansary&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20in%20Progress&descAlignY=58&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;JavaScript+%7C+Node.js+Developer;Building+%7C+Learning+%7C+Improving;Turning+ideas+into+code" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;JavaScript+%7C+TypeScript+%7C+Node.js;Building+%7C+Learning+%7C+Improving;Turning+ideas+into+code" />
 
 <br />
 
@@ -17,8 +17,8 @@
 const youssef = {
     name: "Youssef Mohamed El Ansary",
     role: "Aspiring Software Engineer",
-    languages: ["JavaScript", "HTML", "CSS"],
-    backend: ["Node.js"],
+    languages: ["JavaScript", "TypeScript", "HTML", "CSS"],
+    technologies: ["Node.js", "React", "Next.js", "Spring Boot"],
     interests: [
         "Backend Engineering",
         "Full-Stack Development",
@@ -29,14 +29,23 @@ const youssef = {
 ```
 
 - 🔭 Improving my software engineering skills through practical projects.
-- 🌱 Currently focusing on JavaScript, Node.js, and backend development.
+- 🌱 Exploring full-stack development, backend engineering, and modern development tools.
 - 🧠 Strengthening my problem-solving skills.
 - 🚀 Interested in building scalable applications and writing clean code.
 
-## ⚡ Tech Stack
+## ⚡ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,nodejs,git,github,vscode&theme=dark" />
+
+### Languages
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,java" />
+
+### Frameworks & Runtime
+<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,spring" />
+
+### Tools & DevOps
+<img src="https://skillicons.dev/icons?i=postman,docker,kubernetes,git,github,vscode" />
+
 </div>
 
 ## 🚀 Featured Projects
