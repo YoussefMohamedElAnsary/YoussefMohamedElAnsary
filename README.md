@@ -18,7 +18,10 @@ const youssef = {
     name: "Youssef Mohamed El Ansary",
     role: "Aspiring Software Engineer",
     languages: ["JavaScript", "TypeScript", "HTML", "CSS"],
-    technologies: ["Node.js", "React", "Next.js", "Spring Boot"],
+    technologies: [
+        "Node.js", "React", "Next.js", "Spring Boot",
+        "MongoDB", "Prisma", "PostgreSQL"
+    ],
     interests: [
         "Backend Engineering",
         "Full-Stack Development",
@@ -36,16 +39,7 @@ const youssef = {
 ## ⚡ Tech Stack & Tools
 
 <div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,java" />
-
-### Frameworks & Runtime
-<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,spring" />
-
-### Tools & DevOps
-<img src="https://skillicons.dev/icons?i=postman,docker,kubernetes,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,java,nodejs,react,nextjs,spring,mongodb,prisma,postgres,postman,docker,kubernetes,git,github,vscode&theme=dark" />
 </div>
 
 ## 🚀 Featured Projects
