@@ -58,22 +58,6 @@ const youssef = {
 
 </div>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefMohamedElAnsary&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YoussefMohamedElAnsary&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%"/>
-
-</div>
-
 ## 🚀 Featured Projects
 
 <div align="center">
