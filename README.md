@@ -91,7 +91,7 @@ Software engineering graduate (University of East London / Ain Shams University)
 
 <div align="center">
 
-### 💻 Building something better, one commit at a time.
+### Building something better, one commit at a time.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:0f172a&height=100&section=footer" />
 
