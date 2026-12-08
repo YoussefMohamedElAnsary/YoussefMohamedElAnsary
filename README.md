@@ -16,22 +16,22 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Software engineering graduate (University of East London / Ain Shams University) based in Cairo, Egypt. I enjoy building responsive web applications with React and Next.js, and I'm comfortable on the backend with Node.js, Spring Boot and PostgreSQL. I'm currently looking for a junior frontend or full-stack role.
 
-- 🔭 Building practical projects to sharpen my frontend and full-stack skills
-- 🧱 Working with microservices, Docker and Kubernetes
-- 🧠 Strengthening my problem-solving with data structures and algorithms
-- 🌱 Open to learning from a team and writing clean, maintainable code
+-  Building practical projects to sharpen my frontend and full-stack skills
+-  Working with microservices, Docker and Kubernetes
+-  Strengthening my problem-solving with data structures and algorithms
+-  Open to learning from a team and writing clean, maintainable code
 
-## ⚡ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,angular,nodejs,express,spring,java,mongodb,prisma,postgres,docker,kubernetes,git,github,postman,vscode&theme=dark" />
 </div>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -79,7 +79,7 @@ Software engineering graduate (University of East London / Ain Shams University)
   </a>
 </p>
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <div align="center">
   <a href="https://www.linkedin.com/in/youssef-elansary">
