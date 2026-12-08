@@ -1,11 +1,16 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:0891b2&height=210&section=header&text=Youssef%20Mohamed%20El%20Ansary&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20in%20Progress&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:172554,100:0891b2&height=200&section=header&text=Youssef%20Mohamed%20El%20Ansary&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Software%20Engineer&descAlignY=58&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;JavaScript+%7C+TypeScript+%7C+Node.js;Building+%7C+Learning+%7C+Improving;Turning+ideas+into+code" />
-
-<br />
+<p>
+  <a href="https://www.linkedin.com/in/youssef-elansary">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/YoussefMohamedElAnsary?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
+  </a>
+</p>
 
 </div>
 
@@ -13,33 +18,17 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-const youssef = {
-    name: "Youssef Mohamed El Ansary",
-    role: "Aspiring Software Engineer",
-    languages: ["JavaScript", "TypeScript", "HTML", "CSS"],
-    technologies: [
-        "Node.js", "React", "Next.js", "Spring Boot",
-        "MongoDB", "Prisma", "PostgreSQL"
-    ],
-    interests: [
-        "Backend Engineering",
-        "Full-Stack Development",
-        "Data Structures & Algorithms"
-    ],
-    mindset: "Learn. Build. Improve. Repeat."
-};
-```
+Software engineering graduate (University of East London / Ain Shams University) based in Cairo, Egypt. I enjoy building responsive web applications with React and Next.js, and I'm comfortable on the backend with Node.js, Spring Boot and PostgreSQL. I'm currently looking for a junior frontend or full-stack role.
 
-- 🔭 Improving my software engineering skills through practical projects.
-- 🌱 Exploring full-stack development, backend engineering, and modern development tools.
-- 🧠 Strengthening my problem-solving skills.
-- 🚀 Interested in building scalable applications and writing clean code.
+- 🔭 Building practical projects to sharpen my frontend and full-stack skills
+- 🧱 Working with microservices, Docker and Kubernetes
+- 🧠 Strengthening my problem-solving with data structures and algorithms
+- 🌱 Open to learning from a team and writing clean, maintainable code
 
-## ⚡ Tech Stack & Tools
+## ⚡ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,java,nodejs,react,nextjs,spring,mongodb,prisma,postgres,postman,docker,kubernetes,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,angular,nodejs,express,spring,java,mongodb,prisma,postgres,docker,kubernetes,git,github,postman,vscode&theme=dark" />
 </div>
 
 ## 🚀 Featured Projects
@@ -48,17 +37,17 @@ const youssef = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/YoussefMohamedElAnsary/frameflow">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=frameflow&theme=tokyonight&hide_border=true" width="100%" alt="FrameFlow repository" />
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=frameflow&theme=tokyonight&hide_border=true" width="100%" alt="Frameflow repository" />
       </a>
-      <h3>FrameFlow</h3>
-      <p>An image formatting and video compression tool that simplifies media optimization.</p>
+      <h3>Frameflow</h3>
+      <p>A media workspace for uploading and browsing videos, previewing them in the browser, and preparing images for social media formats. Built with Next.js, Cloudinary, Clerk and PostgreSQL.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/YoussefMohamedElAnsary/Booksore-website">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=Booksore-website&theme=tokyonight&hide_border=true" width="100%" alt="Bookstore Website repository" />
+      <a href="https://github.com/YoussefMohamedElAnsary/bookstore-website">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=bookstore-website&theme=tokyonight&hide_border=true" width="100%" alt="Bookstore Website repository" />
       </a>
       <h3>Bookstore Website</h3>
-      <p>A bookstore web application built with React and Spring Boot.</p>
+      <p>A full-stack bookstore web application built with React and Spring Boot.</p>
     </td>
   </tr>
   <tr>
@@ -67,15 +56,18 @@ const youssef = {
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefMohamedElAnsary&repo=mini-instapay&theme=tokyonight&hide_border=true" width="100%" alt="Mini InstaPay repository" />
       </a>
       <h3>Mini InstaPay</h3>
-      <p>A payment simulation project inspired by digital payment applications.</p>
+      <p>A microservices-based payment simulation with React, Node.js, Express and PostgreSQL, containerized with Docker and orchestrated with Kubernetes.</p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/GenHome/genhome-frontend">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=GenHome&repo=genhome-frontend&theme=tokyonight&hide_border=true" width="100%" alt="GenHome frontend repository" />
+      </a>
       <h3>GenHome</h3>
-      <p>A 3D home design website that lets users explore and design home spaces.</p>
+      <p>An AI-powered 3D home design platform that turns 2D floor plans into interactive rooms.</p>
       <p>
-        <a href="https://github.com/GenHome/genhome-frontend">Frontend Repository</a>
+        <a href="https://github.com/GenHome/genhome-frontend">Frontend</a>
         ·
-        <a href="https://github.com/GenHome/genhome-backend">Backend Repository</a>
+        <a href="https://github.com/GenHome/genhome-backend">Backend</a>
       </p>
     </td>
   </tr>
@@ -90,8 +82,8 @@ const youssef = {
 ## 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://github.com/YoussefMohamedElAnsary">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://www.linkedin.com/in/youssef-elansary">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
@@ -101,6 +93,6 @@ const youssef = {
 
 ### 💻 Building something better, one commit at a time.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:0f172a&height=110&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:172554,100:0f172a&height=100&section=footer" />
 
 </div>
